@@ -60,3 +60,7 @@ MIT
 
 ### Production Compliance Kit (Optional, Standard Pricing)
 - **2027 CA/CO ADMT & AI Privacy Audit Kit ($19)**: Editable notice templates, risk-assessment worksheets, and opt-out implementation checklists available at [Creem](https://www.creem.io/product/prod_6KK2fVLjTb5Un9J1yOlbY1).
+
+## Feedback & Reviews
+
+Found a real issue caught before CI or production? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ccpa-admt-ai-privacy-manifest-auditor&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
